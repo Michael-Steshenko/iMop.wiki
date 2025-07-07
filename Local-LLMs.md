@@ -3,7 +3,7 @@
 Ollama is the backend for running LLMs, while Open WebUI is a web based user interface similar to ChatGPT.
 
 We can run Ollama natively with Python or in a container using Docker or Podman.  
-I haven't ran any benchmarks but it seems like running natively gives better token rates by saving some system resources.  
+I haven't ran any benchmarks but it seems like running natively gives better token rates by saving some system resources so that's the version I'll be using.
 
 #### To run Ollama + native Open WebUI:
 - `brew install ollama`  
