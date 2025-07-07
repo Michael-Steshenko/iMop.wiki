@@ -19,7 +19,7 @@ This only installs Ollama CLI, if you want an icon indicating Ollama is running,
 
 #### Add a start/stop script
 - ```nvim ~/my_scripts/ollama_plus_webui.sh```
-- paste the contents of the (script)[https://github.com/Michael-Steshenko/iMop/blob/main/my_scripts/ollama-plus-webui.sh]
+- paste the contents of the [script](https://github.com/Michael-Steshenko/iMop/blob/main/my_scripts/ollama-plus-webui.sh)
 - ```sudo nvim ~/.zshrc```
 - add an alias for the script ```alias ollamaweb="~/my_scripts/ollama-plus-webui.sh"```
 - now you can use ```ollamaweb start``` and ```ollamaweb stop```
