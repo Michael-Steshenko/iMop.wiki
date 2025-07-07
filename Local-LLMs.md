@@ -5,7 +5,7 @@ Ollama is the backend for running LLMs, while Open WebUI is a web based user int
 We can run Ollama natively with Python or in a container using Docker or Podman.  
 I haven't ran any benchmarks but it seems like running natively gives better token rates by saving some system resources so that's the version I'll be using.
 
-#### To run Ollama + native Open WebUI:
+#### Initial setup
 - `brew install ollama`  
 This only installs Ollama CLI, if you want an icon indicating Ollama is running, download Ollama from the official website.
 - download models	
@@ -17,7 +17,7 @@ This only installs Ollama CLI, if you want an icon indicating Ollama is running,
 - Activate the venv: ```source .venv/bin/activate```
 - get the actual Open WebUI package: ```pip install open-webui```
 
-#### Add a start/stop script for Ollama + Open WebUI:
+#### Add a start/stop script
 - ```nvim ~/my_scripts/ollama_plus_webui.sh```
 - paste the contents of the (script)[https://github.com/Michael-Steshenko/iMop/blob/main/my_scripts/ollama-plus-webui.sh]
 - ```sudo nvim ~/.zshrc```
