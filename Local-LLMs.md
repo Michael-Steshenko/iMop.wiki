@@ -25,12 +25,12 @@ This only installs Ollama CLI, if you want an icon indicating Ollama is running,
 - now you can use ```ollamaweb start``` and ```ollamaweb stop```
 
 #### Manual control without the script
-##### Starting manually:
+##### Starting manually
 - ```brew services start ollama``` / ```brew services restart ollama```
 - ```cd projects/python/open-webui```
 - Activate the venv: ```source .venv/bin/activate```
 - ```open-webui serve```
 
-##### Shutting down manually:
+##### Shutting down manually
 - kill the terminal window running Open WebUI
 - ```brew services stop ollama```
