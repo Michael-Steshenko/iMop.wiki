@@ -1,4 +1,4 @@
-To use the original brew installation on a second Mac user, we need to define an `ogbrew()` command that will run `brew` as the main user in `.zshrc`:
+To use the original brew installation on a second Mac user, we need to define an `ogbrew()` command that will run `brew` as the main user in `.zshenv`, we place it in `.zshenv` instead of `.zshrc` so that it's available in scripts too:
 ```
 # Making brew work on multi-user setup
 # This makes it so ogbrew is brew from michaelsteshenko account
