@@ -16,3 +16,6 @@ System Settings > Desktop & Dock > Windows > Tiled windows have margins (switch 
 ## Hold key for key repeat
 `defaults write -g ApplePressAndHoldEnabled -bool false`  
 Then in system settings set `key repeat rate` and `delay until repeat` to fastest values.
+
+## Always show dotfiles in finder
+`defaults write com.apple.finder AppleShowAllFiles -bool true; killall Finder`
